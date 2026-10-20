@@ -5,6 +5,10 @@ What changed in Kryoto Auto-fixer, newest first.
 - **Before writing:** bump `version` in `package.json`, `src-tauri/tauri.conf.json` and `src-tauri/Cargo.toml` together; the release workflow publishes a version once its section is here.
 - **Sections:** `### Added`, `### Changed`, `### Fixed`, `### Removed`. A bold lead and a sentence or two.
 
+## [0.1.1] - 2026-10-20
+
+Maintenance release for the Kryoto 0.13.0 update. No player-facing changes.
+
 ## [0.1.0] - 2026-10-10
 
 ### Added
