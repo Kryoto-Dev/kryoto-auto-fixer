@@ -1,7 +1,7 @@
 # Kryoto Auto-fixer
 
 A portable Windows app that repairs an installed Kryoto game: put it in the game folder, pick a
-source, press the K// logo. Every repair can be undone.
+source, press the logo. Every repair can be undone.
 
 **Kryoto** · Tauri 2 (Rust) + React · MIT · [Download](https://github.com/Kryoto-Dev/kryoto-auto-fixer/releases/latest) · [All repos](https://github.com/Kryoto-Dev)
 

@@ -1,7 +1,7 @@
 # Using the Auto-fixer
 
 Put **auto-fixer-gbef.exe inside the game folder**, close the game, choose a
-source and press the K// logo. Offline offers GBE Fork and RUNE's Regular,
+source and press the logo. Offline offers GBE Fork and RUNE's Regular,
 Steakclient and Steamclient profiles. Online offers Kryoto Online and requires
 Steam running.
 
